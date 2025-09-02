@@ -1,7 +1,7 @@
 package prob1;
 
 /**
- * Represents a baskeball player
+ * Represents a baskeball playerzzz
  *
  */
 public class BasketballPlayer {
@@ -208,4 +208,5 @@ public class BasketballPlayer {
 		return msg;
 	}
 }
+
 
